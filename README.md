@@ -1,5 +1,7 @@
 # Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease Classification
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24836388.svg)](https://doi.org/10.5281/zenodo.24836388)
+
 This repository contains the analysis code and experimental outputs supporting a participant-level, confound-aware evaluation of gait-based Huntington’s disease (HD) classification using the PhysioNet Gait in Neurodegenerative Disease Database (GaitNDD).
 
 ## Dataset
