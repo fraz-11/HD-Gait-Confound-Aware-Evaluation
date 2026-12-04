@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+doi: "10.5281/zenodo.24836388"
 message: "If you use this software, please cite it using the following metadata."
 title: "Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease Classification"
 type: software
