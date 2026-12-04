@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the following metadata."
+title: "Confound-Aware and Reliability-Centered Evaluation of Gait-Based Huntington’s Disease Classification"
+type: software
+authors:
+  - family-names: Aslam
+    given-names: Fraz
+    orcid: "https://orcid.org/0009-0000-5680-9675"
+  - family-names: Shah
+    given-names: Nauman Irshad Ali
+  - family-names: Noor
+    given-names: Minahil
+  - family-names: Amir
+    given-names: Muhammad Umer
+  - family-names: Ahmad
+    given-names: Ali
+version: 1.0.0
+license: MIT
+keywords:
+  - Huntington's disease
+  - gait analysis
+  - confound-aware machine learning
+  - nested cross-validation
+  - prediction reliability
+  - reproducible research
